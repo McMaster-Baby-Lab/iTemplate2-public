@@ -41,11 +41,8 @@ keywords:
   - wearable eye tracking
   - MediaPipe
   - Python
-# TODO: when the paper is published, add its journal, volume, year and DOI below
-# (and doi: at the top level if the software gets its own DOI, for example via Zenodo).
 preferred-citation:
   type: article
-  status: in-press
   title: "iTemplate2: An open-source Python toolbox for automatic eye-movement analysis of dynamic facial stimuli"
   authors:
     - family-names: Xiao
@@ -60,6 +57,11 @@ preferred-citation:
       given-names: Danyang
     - family-names: Trainor
       given-names: Laurel J.
+  journal: "Behavior Research Methods"
+  volume: 59
+  year: 2027
+  doi: "10.3758/s13428-026-03250-3"
+  notes: "Article 9. Published online 30 November 2026."
 references:
   - type: article
     title: "iTemplate: A template-based eye movement data analysis approach"

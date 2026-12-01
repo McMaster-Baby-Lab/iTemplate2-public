@@ -2,7 +2,7 @@
 
 **An open-source Python toolbox for automatic eye-movement analysis of dynamic facial stimuli.**
 
-[Project page](https://mcmaster-baby-lab.github.io/iTemplate2-public/) · [Demo video](https://mcmaster-baby-lab.github.io/iTemplate2-public/#demo) · [User guide](docs/user-guide.md) · [Report an issue](https://github.com/McMaster-Baby-Lab/iTemplate2-public/issues) · [License: GPL v3](LICENSE)
+[Project page](https://mcmaster-baby-lab.github.io/iTemplate2-public/) · [Published paper](https://doi.org/10.3758/s13428-026-03250-3) · [Demo video](https://mcmaster-baby-lab.github.io/iTemplate2-public/#demo) · [User guide](docs/user-guide.md) · [Report an issue](https://github.com/McMaster-Baby-Lab/iTemplate2-public/issues) · [License: GPL v3](LICENSE)
 
 ![iTemplate2 face extraction screen](docs/assets/face-extraction.webp)
 
@@ -126,9 +126,9 @@ The software is also archived on the [Open Science Framework](https://osf.io/54v
 
 If you use iTemplate2 in your research, please cite:
 
-> Xiao, N. G., Román-Caballero, R., Fang, W., Ripley, S., Han, D., & Trainor, L. J. (in press). iTemplate2: An open-source Python toolbox for automatic eye-movement analysis of dynamic facial stimuli.
+> Xiao, N. G., Román-Caballero, R., Fang, W., Ripley, S., Han, D., & Trainor, L. J. (2027). iTemplate2: An open-source Python toolbox for automatic eye-movement analysis of dynamic facial stimuli. *Behavior Research Methods, 59*, Article 9. [doi.org/10.3758/s13428-026-03250-3](https://doi.org/10.3758/s13428-026-03250-3)
 
-<!-- TODO: add journal, volume, year and DOI once available (also in CITATION.cff) -->
+Published online November 30, 2026. [Publisher PDF](https://trebuchet.public.springernature.app/get_content/b6bce858-a332-4ca0-8cb6-3ec5a5628800) · [Example datasets and supplementary materials on OSF](https://osf.io/54v9e/)
 
 GitHub's **Cite this repository** button, in the sidebar, uses [`CITATION.cff`](CITATION.cff).
 
